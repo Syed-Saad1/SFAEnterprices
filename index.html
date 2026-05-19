@@ -8,7 +8,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
         integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link rel="shortcut icon" href="./Accets/logo (2).png" type="image/x-icon">
+    <link rel="shortcut icon" href="./Accets/SFAEnterPricesLogo.png" type="image/x-icon">
     <link href="./output.css" rel="stylesheet">
 </head>
 
@@ -19,20 +19,28 @@
         <nav>
             <div
                 class="bg-green-500 w-full h-auto md:h-28 flex justify-between sm:px-10 px-2 items-center sm:items-start">
-                <img class="h-28 w-28" src="./Accets/SFAEnterPricesLogo.png" alt=""> <!-- Desktop Menu -->
+                <img class="h-28 w-28" src="./Accets/SFAEnterPricesLogo.png" alt=""> 
                 <div class="hidden sm:flex px-4 gap-7 py-2">
                     <div class="flex gap-7 font-semibold text-white"> <a href="#">Home</a> <a href="#">About</a> <a
                             href="#Product">Products</a> <a href="#">Contact Us</a> </div>
                     <div class="flex gap-2"> <img class="h-10 w-10 object-cover" src="./Accets/easypaisa.png" alt="">
+                        
                         <div>
                             <p class="text-white">0312-2921994</p>
                             <h1 class="text-[#ffe0e0] font-bold">Syed Furqan Qadri</h1>
                         </div>
+                        
                     </div>
-                </div> <!-- Mobile Button -->
+                     <input
+        id="searchInput"
+        type="text"
+        placeholder="Search Our Product..."
+        class="w-48 px-4 rounded-xl outline-none border-2 border-white text-white"
+    >
+                </div> 
                 <div class="sm:hidden"> <img id="menuBtn" class="h-14 w-14 pt-2 cursor-pointer"
                         src="./Accets/nav menu.png" alt=""> </div>
-            </div> <!-- ✅ MOBILE MENU (NEW – layout safe) -->
+            </div> 
             <div id="mobileMenu" class="hidden sm:hidden bg-green-500 text-white px-6 py-4 space-y-4 font-semibold"> <a
                     href="#" class="block">Home</a> <a href="#" class="block">About</a> <a href="#Product"
                     class="block">Products</a> <a href="#" class="block">Contact Us</a>
@@ -41,8 +49,21 @@
                         <p>0312-2921994</p>
                         <h1 class="text-[#ffe0e0] font-bold">Syed Furqan Qadri</h1>
                     </div>
+                       
                 </div>
+                <div class="relative w-full sm:w-[500px]">
+                     <input
+        id="searchInput"
+        type="text"
+        placeholder="Search Our Product..."
+        class=""
+    >
+    <i class="fa-solid fa-magnifying-glass absolute left-4 top-4 text-gray-500"></i>
+
+
+</div>
             </div>
+            
         </nav>
 
     </section>
@@ -78,11 +99,11 @@
             <div class="flex flex-wrap mt-10 gap-x-14 gap-y-10 justify-center items-center">
 
 
-                <div class="w-[250px] h-[460px] bg-white shadow-2xl rounded-4xl overflow-hidden">
+                <div class=" product-card w-[250px] h-[460px] bg-white shadow-2xl rounded-4xl overflow-hidden">
                     <img class="h-62 pb-10 w-full object-cover mx-auto bg-gray-200" src="./Accets/clartek250tab.png "
                         alt="">
                     <div class="px-2 py-3">
-                        <h1 class="text-[19px] font-bold text-black">Claritek 250mg tab</h1>
+                        <h1 class="product-name  text-[19px] font-bold text-black">Claritek 250mg tab</h1>
                         <p class="text-[14px] pt-1 text-[#6E7070]">An antibiotic used treat bacterial infections of the
                             respiratory tract, skin, throat.
                             Helps stop bacterial relieves infection-related symptoms.</p>
@@ -98,10 +119,10 @@
                     <br>
                 </div>
 
-                <div class="w-[250px] h-[460px] bg-white shadow-2xl rounded-4xl overflow-hidden">
+                <div class="product-card w-[250px] h-[460px] bg-white shadow-2xl rounded-4xl overflow-hidden">
                     <img class="h-62 pb-10 w-full object-cover mx-auto bg-gray-200" src="./Accets/Cladrop.png " alt="">
                     <div class="px-2 py-3">
-                        <h1 class="text-[19px] font-bold text-black">Claritek Drop</h1>
+                        <h1 class="product-name  text-[19px] font-bold text-black">Claritek Drop</h1>
                         <p class="text-[14px] pt-1 text-[#6E7070]">Claritek Drop is a doctor-prescribed antibiotic used
                             to treat bacterial infections. It
                             provides
@@ -118,11 +139,11 @@
                     <br>
                 </div>
 
-                <div class="w-[250px] h-[460px] bg-white shadow-2xl rounded-4xl overflow-hidden">
+                <div class="product-card w-[250px] h-[460px] bg-white shadow-2xl rounded-4xl overflow-hidden">
                     <img class="h-62 pb-10 w-full object-cover mx-auto bg-gray-200" src="./Accets/Clartek125.png "
                         alt="">
                     <div class="px-2 py-3">
-                        <h1 class="text-[19px] font-bold text-black">Claritek Syrup</h1>
+                        <h1 class="product-name text-[19px] font-bold text-black">Claritek Syrup</h1>
                         <p class="text-[14px] pt-1 text-[#6E7070]">Claritek 125 Syrup is an antibiotic used to treat
                             bacterial infections in children. It provides safe and effective relief when used on a
                             doctor’s advice.</p>
@@ -139,10 +160,10 @@
                     <br>
                 </div>
 
-                <div class="w-[250px] h-[460px] bg-white shadow-2xl rounded-4xl overflow-hidden">
+                <div class="product-card w-[250px] h-[460px] bg-white shadow-2xl rounded-4xl overflow-hidden">
                     <img class="h-62 pb-10 w-full object-cover mx-auto bg-gray-200" src="./Accets/bronkal.png " alt="">
                     <div class="px-2 py-3">
-                        <h1 class="text-[19px] font-bold text-black">Bronkal Syrup</h1>
+                        <h1 class="product-name text-[19px] font-bold text-black">Bronkal Syrup</h1>
                         <p class="text-[14px] pt-1 text-[#6E7070]">Bronkal Syrup helps relieve cough, chest congestion,
                             and breathing difficulty. It works by loosening mucus and making breathing easier.</p>
                         <p class="text-green-700 font-semibold text-end pt-1">Dis : Only <sub
@@ -157,10 +178,10 @@
                     <br>
                 </div>
 
-                <div class="w-[250px] h-[460px] bg-white shadow-2xl rounded-4xl overflow-hidden">
+                <div class="product-card w-[250px] h-[460px] bg-white shadow-2xl rounded-4xl overflow-hidden">
                     <img class="h-62 pb-10 w-full object-cover mx-auto bg-gray-200" src="./Accets/Digas.png " alt="">
                     <div class="px-2 py-3">
-                        <h1 class="text-[19px] font-bold text-black">Digas Drop</h1>
+                        <h1 class="product-name text-[19px] font-bold text-black">Digas Drop</h1>
                         <p class="text-[14px] pt-1 text-[#6E7070]">Digas Drops used relieve gas, bloating, and
                             stomach discomfort.
                             quick relief from abdominal fullness.
@@ -196,10 +217,10 @@
                     <br>
                 </div> -->
 
-                <div class="w-[250px] h-[460px] bg-white shadow-2xl rounded-4xl overflow-hidden">
+                <div class="product-card w-[250px] h-[460px] bg-white shadow-2xl rounded-4xl overflow-hidden">
                     <img class="h-62 pb-10 w-full object-cover mx-auto bg-gray-200" src="./Accets/osnat.png " alt="">
                     <div class="px-2 py-3">
-                        <h1 class="text-[19px] font-bold text-black">Osnate D tab</h1>
+                        <h1 class="product-name text-[19px] font-bold text-black">Osnate D tab</h1>
                         <p class="text-[14px] pt-1 text-[#6E7070]">Osnate-D Tablet calcium and vitamin D supplement
                             strengthen bones and teeth.
                             helps prevent or treat calcium deficiency overall bone health.</p>
@@ -234,10 +255,10 @@
                     <br>
                 </div> -->
 
-                <div class="w-[250px] h-[460px] bg-white shadow-2xl rounded-4xl overflow-hidden">
+                <div class="product-card w-[250px] h-[460px] bg-white shadow-2xl rounded-4xl overflow-hidden">
                     <img class="h-62 pb-10 w-full object-cover mx-auto bg-gray-200" src="./Accets/Dowmoxi.png " alt="">
                     <div class="px-2 py-3">
-                        <h1 class="text-[19px] font-bold text-black">Dowmoxi 400mg</h1>
+                        <h1 class="product-name text-[19px] font-bold text-black">Dowmoxi 400mg</h1>
                         <p class="text-[14px] pt-1 text-[#6E7070]">A broad-spectrum antibiotic used to treat bacterial
                             infections of the lungs, skin, and sinuses.
                             Works by stopping the growth of bacteria.</p>
@@ -253,11 +274,11 @@
                     <br>
                 </div>
 
-                <div class="w-[250px] h-[460px] bg-white shadow-2xl rounded-4xl overflow-hidden">
+                <div class="product-card w-[250px] h-[460px] bg-white shadow-2xl rounded-4xl overflow-hidden">
                     <img class="h-62 pb-10 w-full object-cover mx-auto bg-gray-200" src="./Accets/Vomilux syrup.png "
                         alt="">
                     <div class="px-2 py-3">
-                        <h1 class="text-[19px] font-bold text-black">Vomilux Syrup</h1>
+                        <h1 class="product-name text-[19px] font-bold text-black">Vomilux Syrup</h1>
                         <p class="text-[14px] pt-1 text-[#6E7070]">Vomilux Syrup is used to help control nausea and
                             vomiting. It provides quick relief and is taken on a doctor’s advice for safe use.</p>
                         <p class="text-green-700 font-semibold text-end pt-1">Dis : Only <sub
@@ -678,6 +699,23 @@
                     </div>
                 </div>
 
+                   <div class="w-[250px] h-[460px] bg-white shadow-2xl rounded-4xl overflow-hidden">
+                    <img class="h-62 pb-10 w-full object-cover mx-auto bg-gray-200" src="./Accets/DromaxDrop6.png "
+                        alt="">
+                    <div class="px-2 py-3">
+                        <h1 class="text-[19px] font-bold text-black">Dromax Drop</h1>
+                        <p class="text-[14px] pt-1 text-[#6E7070]">Dromax Drop Relieves dry cough, helps soothe throat
+                            irritation and reduces coughing effectively.
+                        </p>
+                        <p class="text-green-700 font-semibold text-end pt-1">Dis : Extra <sub
+                                class="text-[18px] font-bold text-red-500">6%</sub></p>
+                        <div class="flex justify-center mt-1">
+                            <input class="border-2 focus:outline-none text-black px-2 py-1 w-24" type="number"
+                                placeholder="Quantity">
+                            <a href="#"><button class="bg-black text-white font-bold py-2 px-2">Done</button></a>
+                        </div>
+                    </div>
+                </div>
 
                 <div class="w-[250px] h-[460px] bg-white shadow-2xl rounded-4xl overflow-hidden">
                     <img class="h-62 pb-10 w-full object-cover mx-auto bg-gray-200" src="./Accets/levoprid2.png "
@@ -3223,7 +3261,7 @@
                 <h2 id="GI" class="px-3 mt-4 text-5xl text-center font-bold text-blue-600">General items</h2>
             </div>
 
-            <div class="flex flex-wrap mt-10 gap-x-14 gap-y-10 justify-center items-center">
+       <div class="flex flex-wrap mt-10 gap-x-14 gap-y-10 justify-center items-center">
 
 
 
@@ -4083,7 +4121,7 @@
                     </div>
                 </div>
 
-            </div>
+            </div>     
         </div>
         <br>
         <br>
