@@ -1,49 +1,36 @@
 const menuBtn = document.getElementById("menuBtn");
 const mobileMenu = document.getElementById("mobileMenu");
 
-menuBtn.onclick = function () {
+menuBtn.onclick = () => {
   mobileMenu.classList.toggle("hidden");
 };
 
-// SEARCH FUNCTION
-function setupSearch(inputId) {
-  const searchInput = document.getElementById(inputId);
+const searchInput = document.getElementById("searchInput");
 
-  searchInput.addEventListener("input", function () {
-    const searchValue = searchInput.value.toLowerCase();
+searchInput.addEventListener("input", function () {
+  const value = this.value.toLowerCase();
 
-    const productCards = document.querySelectorAll(".product-card");
+  const cards = document.querySelectorAll(".product-card");
+  let first = null;
 
-    let firstVisibleCard = null;
+  cards.forEach((card) => {
+    const name =
+      card.querySelector(".product-name")?.innerText.toLowerCase() || "";
 
-    productCards.forEach(function (card) {
-      const productName = card
-        .querySelector(".product-name")
-        .innerText.toLowerCase();
-
-      if (productName.includes(searchValue)) {
-        card.style.display = "block";
-
-        if (!firstVisibleCard) {
-          firstVisibleCard = card;
-        }
-      } else {
-        card.style.display = "none";
-      }
-    });
-
-    // AUTO SCROLL
-    if (firstVisibleCard && searchValue !== "") {
-      setTimeout(() => {
-        window.scrollTo({
-          top: firstVisibleCard.offsetTop - 100,
-          behavior: "smooth",
-        });
-      }, 200);
+    if (name.includes(value)) {
+      card.style.display = "block";
+      if (!first) first = card;
+    } else {
+      card.style.display = "none";
     }
   });
-}
 
-// Desktop + Mobile Search
-setupSearch("desktopSearch");
-setupSearch("mobileSearch");
+  if (first && value !== "") {
+    setTimeout(() => {
+      window.scrollTo({
+        top: first.offsetTop - 120,
+        behavior: "smooth",
+      });
+    }, 150);
+  }
+});
